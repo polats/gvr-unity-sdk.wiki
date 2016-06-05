@@ -12,6 +12,4 @@ Create New "Unified VR" Unity Project:
 * Copy all scene gameobjects in hierarchy onto a "Daydream" parent
 * Copy Daydream object to "UnifiedScene"
 * Move all oculus gameobjects in hierarchy onto an "Oculus" parent
-
-Ongoing:
-* Merge gameobjects and script code from both Daydream and Oculus parent objects to allow player to use a unified camera and input object
+* Create a subclass of Oculus classes (UnifiedVRRig, etc) and merge all components into UnifiedVR GameObjects
